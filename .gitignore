@@ -1,0 +1,24 @@
+# Python environments and generated caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local databases, downloads and temporary build products
+*.class
+*.log
+*.zip
+tmp/
+build/
+runtime/
+.DS_Store
+Thumbs.db
+~$*
