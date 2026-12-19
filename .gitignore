@@ -1,23 +1,28 @@
-# Python environments and generated caches
+# Python and local environments
 __pycache__/
 *.py[cod]
 .venv/
 venv/
-.pytest_cache/
 
-# Credentials and local settings
+# Local credentials and settings
 .env
 .env.*
-!.env.example
-*.pem
 *.key
+*.pem
 
-# Local databases, downloads and temporary build products
+# Dataset and generated analysis outputs
+data/*.csv
+data/*.json
+results/
+figures/
+
+# Local runtime and temporary files
 *.class
 *.log
 *.zip
+*.pptx
+*.docx
 tmp/
-build/
 runtime/
 .DS_Store
 Thumbs.db
